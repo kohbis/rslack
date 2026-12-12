@@ -8,7 +8,7 @@ workflows:
     '.github/workflows/release-and-cargo-publish.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/create-github-app-token@v3.4.0'
-        - 'dtolnay/rust-toolchain@stable'
+        - 'dtolnay/rust-toolchain@master'
         - 'googleapis/release-please-action@v5.0.0'
         - 'swatinem/rust-cache@v2.9.3'
 dependencies:
@@ -22,9 +22,9 @@ dependencies:
         commit: 'sha1-f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc'
         owner_id: 44036562
         repo_id: 642580244
-    'dtolnay/rust-toolchain@stable':
-        ref: 'stable'
-        commit: 'sha1-39008827e6b4319a349e9a42dfc90579dd25f1ca'
+    'dtolnay/rust-toolchain@master':
+        ref: 'master'
+        commit: 'sha1-d915a31d3cb64096b97269d1c7dd6373c82e7d31'
         owner_id: 1940490
         repo_id: 260749683
     'googleapis/release-please-action@v5.0.0':
