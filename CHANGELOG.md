@@ -1,5 +1,45 @@
 # Changelog
 
+## [0.6.6](https://github.com/kohbis/rslack/compare/v0.6.5...v0.6.6) (2026-12-26)
+
+
+### Miscellaneous Chores
+
+* **deps:** bump actions/create-github-app-token from 3.3.0 to 3.4.0 ([9482268](https://github.com/kohbis/rslack/commit/94822689f8740ea7137716cb4322de4d4ad5ec15))
+* **deps:** bump actions/create-github-app-token from 3.3.0 to 3.4.0 ([6545ac4](https://github.com/kohbis/rslack/commit/6545ac488a657f9670a61c095e3349cd9b1b4c31))
+* **deps:** bump actions/create-github-app-token from 3.4.0 to 3.5.0 ([39a6cfd](https://github.com/kohbis/rslack/commit/39a6cfd8d7d7d8df1e45d07636180ee979a88998))
+* **deps:** bump actions/create-github-app-token from 3.4.0 to 3.5.0 ([a924aa6](https://github.com/kohbis/rslack/commit/a924aa62fe8e3136043a27d211fefebdf9dbd4a7))
+* **deps:** bump anyhow from 1.0.104 to 1.0.105 ([5b99320](https://github.com/kohbis/rslack/commit/5b993205ba5be9cd154bef2ce3b9ad707044ddd2))
+* **deps:** bump anyhow from 1.0.104 to 1.0.105 ([680f3a4](https://github.com/kohbis/rslack/commit/680f3a42a2f04199f442e92d5f0aaff2449950a3))
+* **deps:** bump chrono from 0.4.45 to 0.4.46 ([c2df752](https://github.com/kohbis/rslack/commit/c2df7529009a1a8ac8ee46f3ac075170012ecbee))
+* **deps:** bump chrono from 0.4.45 to 0.4.46 ([f3e1e8b](https://github.com/kohbis/rslack/commit/f3e1e8b25070b704ce5360b53486880fcd10c92d))
+* **deps:** bump clap from 4.6.8 to 4.6.9 ([c69e650](https://github.com/kohbis/rslack/commit/c69e6500453ae791af1981964a11ce6c376b57cd))
+* **deps:** bump clap from 4.6.8 to 4.6.9 ([be40386](https://github.com/kohbis/rslack/commit/be403861ef857387b12109ced32856fc651a203f))
+* **deps:** bump clap from 4.6.9 to 4.6.10 ([adb2dac](https://github.com/kohbis/rslack/commit/adb2daceea917a73eb12e0c3839c6d520d584c4b))
+* **deps:** bump clap from 4.6.9 to 4.6.10 ([9cd3adc](https://github.com/kohbis/rslack/commit/9cd3adce8738193a0d7815d3add1d3e3b7173020))
+* **deps:** bump googleapis/release-please-action from 5.0.0 to 5.0.2 ([118e73b](https://github.com/kohbis/rslack/commit/118e73bb0123203263f0b9f083aa4179643acda5))
+* **deps:** bump googleapis/release-please-action from 5.0.0 to 5.0.2 ([a093295](https://github.com/kohbis/rslack/commit/a09329576996bd6fb006a603fdab407e2ce0d938))
+* **deps:** bump googleapis/release-please-action from 5.0.2 to 5.0.4 ([d9a3aee](https://github.com/kohbis/rslack/commit/d9a3aeeae935512086a2162849719fa1edae7989))
+* **deps:** bump googleapis/release-please-action from 5.0.2 to 5.0.4 ([37b5a8d](https://github.com/kohbis/rslack/commit/37b5a8db02bb480d4841b92ba00a79c21190e901))
+* **deps:** bump libc from 0.2.191 to 0.2.192 ([b18404a](https://github.com/kohbis/rslack/commit/b18404a5d06d9f6b3f32d1f7377e665d443d9ad2))
+* **deps:** bump libc from 0.2.191 to 0.2.192 ([444405b](https://github.com/kohbis/rslack/commit/444405b625604d5293a17631d51e92c1bc2da240))
+* **deps:** bump serde from 1.0.229 to 1.0.230 ([892ae99](https://github.com/kohbis/rslack/commit/892ae99f5332be4d9526e761e26777d88124fe2c))
+* **deps:** bump serde from 1.0.229 to 1.0.230 ([6f3b742](https://github.com/kohbis/rslack/commit/6f3b742e91926975423f43c6bb331401c4e49a3e))
+* **deps:** bump serde_json from 1.0.154 to 1.0.157 ([70dbeb9](https://github.com/kohbis/rslack/commit/70dbeb98af0b83784bff9d1bbb1a5852bd12122a))
+* **deps:** bump serde_json from 1.0.154 to 1.0.157 ([0a04e9b](https://github.com/kohbis/rslack/commit/0a04e9be4f43e0f0bcf4b1c6227a4759af1a6bfe))
+* **deps:** bump tokio from 1.54.1 to 1.54.2 ([00ce1cc](https://github.com/kohbis/rslack/commit/00ce1cc84d142a07206823ca05196ebc007d8fb1))
+* **deps:** bump tokio from 1.54.1 to 1.54.2 ([d7eafcb](https://github.com/kohbis/rslack/commit/d7eafcb2945fbf8600120d97c5d68400bbe77175))
+* **deps:** bump tokio from 1.54.2 to 1.55.0 ([abdff5c](https://github.com/kohbis/rslack/commit/abdff5ceb5b2a015f764ea45c0dcb39848d08514))
+* **deps:** bump tokio from 1.54.2 to 1.55.0 ([4debf1f](https://github.com/kohbis/rslack/commit/4debf1f63a4c4ccf8646828dee5d883682e77182))
+* **deps:** bump url from 2.5.8 to 2.5.9 ([8ab53ed](https://github.com/kohbis/rslack/commit/8ab53eddfa7446e8281e87827d6dea24cacc5daf))
+* **deps:** bump url from 2.5.8 to 2.5.9 ([e72f712](https://github.com/kohbis/rslack/commit/e72f7120820f1a3cc3c7bf7bc1d49942b9e6c11b))
+
+
+### Continuous Integration
+
+* 🎡 pin dtolnay/rust-toolchain to master instead of stable ([6b09670](https://github.com/kohbis/rslack/commit/6b096706a7da43b29130ff860f3ed8598144c099))
+* 🎡 pin dtolnay/rust-toolchain to master instead of stable ([1647e7e](https://github.com/kohbis/rslack/commit/1647e7e8d97181ab682bc207f0aa9577d3068529))
+
 ## [0.6.5](https://github.com/kohbis/rslack/compare/v0.6.4...v0.6.5) (2026-11-21)
 
 
