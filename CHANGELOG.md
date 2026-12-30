@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.6.7](https://github.com/kohbis/rslack/compare/v0.6.6...v0.6.7) (2026-12-30)
+
+
+### Continuous Integration
+
+* name the App credentials after the homebrew-tap-releaser App ([13f116c](https://github.com/kohbis/rslack/commit/13f116c8bb4ce7356efe3a90f6630b6c553dc342))
+* name the App credentials after the homebrew-tap-releaser App ([b179aab](https://github.com/kohbis/rslack/commit/b179aab4180ce4ad38162bf1266459bceb2ea1a4))
+* name the release App credentials after their purpose ([00e7759](https://github.com/kohbis/rslack/commit/00e775956f4b0c56aaa886bcf570f9263b275127))
+* use the release-please App's own credentials for release-please ([4049735](https://github.com/kohbis/rslack/commit/4049735e58032d27f59572f071d6256bfdb9009b))
+* use the release-please App's own credentials for release-please ([0648bc8](https://github.com/kohbis/rslack/commit/0648bc82b9e2925e965f10af00ef3f599d2e9b30))
+
 ## [0.6.6](https://github.com/kohbis/rslack/compare/v0.6.5...v0.6.6) (2026-12-26)
 
 
