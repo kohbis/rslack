@@ -46,8 +46,8 @@ jobs:
       - uses: actions/create-github-app-token@v3.5.0
         id: app-token
         with:
-          client-id: ${{ vars.HOMEBREW_TAP_RELEASER_CLIENT_ID }}
-          private-key: ${{ secrets.HOMEBREW_TAP_RELEASER_PRIVATE_KEY }}
+          client-id: ${{ vars.RELEASE_PLEASE_APP_CLIENT_ID }}
+          private-key: ${{ secrets.RELEASE_PLEASE_APP_PRIVATE_KEY }}
 
       - uses: googleapis/release-please-action@v5.0.4
         id: release
