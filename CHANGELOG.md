@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.6.8](https://github.com/kohbis/rslack/compare/v0.6.7...v0.6.8) (2026-12-31)
+
+
+### Miscellaneous Chores
+
+* **deps:** bump tokio from 1.55.0 to 1.55.1 ([36274fb](https://github.com/kohbis/rslack/commit/36274fb9d3c196bb0731db7ee22c4f34d444fcf1))
+* **deps:** bump tokio from 1.55.0 to 1.55.1 ([bb20b6e](https://github.com/kohbis/rslack/commit/bb20b6eabbffd23f6f7aba58c846764b39fd6154))
+
 ## [0.6.7](https://github.com/kohbis/rslack/compare/v0.6.6...v0.6.7) (2026-12-30)
 
 
